@@ -62,7 +62,7 @@ by setting them from `true` to `false` in a text editor:
 
 ## Notes
 
- - The first execution of the script will take a long time. 
+ - The first execution of the script will take a long time (up to 12 hours). 
    After that, movie details and Trakt lists are cached, so it should run 
    quicker. Large sections (such as TV Shows) will still take a significant time.
 
