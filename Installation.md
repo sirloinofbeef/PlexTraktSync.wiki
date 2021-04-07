@@ -12,7 +12,9 @@ To setup this project on your computer, [download the latest version](https://gi
 
 Use the files in the data folder to complete the following steps:
 
-* If you don't have it already, install Python - http://www.python.org
+* If you don't have it already, install Python - http://www.python.org  
+
+* Navigate your terminal / command prompt to the 'data' folder of the downloaded script.
 
 * Run 'pip3 install -r requirements.txt' to install the required Python packages:
 
