@@ -16,17 +16,11 @@ Use the files in the data folder to complete the following steps:
 
 * Run 'pip3 install -r requirements.txt' to install the required Python packages:
 
-* To connect to Trakt you need to create a new API app: Visit
-  `https://trakt.tv/oauth/applications/new`, give it a meaningful name and enter
-  `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript
-  origins and the checkboxes blank.
+* To connect to Trakt you need to create a new API app: Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript origins and the checkboxes blank.
 
-* Then, run `python3 main.py`.
+* Run `python3 main.py`.
 
-* At first run, you will be asked to setup Trakt and Plex access.
-  Follow the instructions, your credentials and API keys will be stored in
-  `.env` and `.pytrakt.json` files.
-  You can take a look at the progress in the `last_update.log` file which will be created. 
+* At first run, you will be asked to setup Trakt and Plex access. Follow the instructions, your credentials and API keys will be stored in `.env` and `.pytrakt.json` files. You can take a look at the progress in the `last_update.log` file which will be created. 
 
 * An example cronjob line that would run this script every 12 hours:
 
