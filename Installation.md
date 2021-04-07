@@ -5,7 +5,7 @@ To setup this project on your own machine, [download the latest version](https:/
 
 **Windows**
 * If you don't have it already, install Python - http://www.python.org  
-   * During install select the *Add Python X.X to PATH* option alongside the default values.  
+   * During install select the *_Add Python X.X to PATH_* option alongside the default values.  
 * Run setup.bat and follow the prompts.  
    * Just run it as normal, NOT elevated to Administrator.
 
