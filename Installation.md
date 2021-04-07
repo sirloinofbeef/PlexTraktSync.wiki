@@ -2,7 +2,8 @@ To setup this project on your computer, [download the latest version](https://gi
 
 ## Windows
 * If you don't have it already, install Python - http://www.python.org  
-   * During install select the **_Add Python X.X to PATH_** option alongside the default values.  
+   * During install select the **_Add Python X.X to PATH_** option alongside the default values. 
+*  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to, eg. `C:\PlexTrakySync`.  
 * Run setup.bat and follow the prompts.  
    * Run it as normal, NOT elevated to Administrator.
 
