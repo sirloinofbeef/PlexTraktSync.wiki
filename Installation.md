@@ -1,6 +1,3 @@
-
-## Setup
-
 To setup this project on your own machine, [download the latest version](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and then:
 
 **Windows**
