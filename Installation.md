@@ -14,9 +14,9 @@ Use the files in the data folder to complete the following steps:
 
 * If you don't have it already, install Python - http://www.python.org  
 
-* Open a terminal / command prompt and navigate to the 'data' directory of the downloaded script using the command 'CD' followed by the path to the data directory.
+* Open a terminal / command prompt and navigate to the 'data' directory of the downloaded script using the command `CD` followed by the path to the data directory.
 
-* Run 'pip3 install -r requirements.txt' to install the required Python packages:
+* Run `pip3 install -r requirements.txt` to install the required Python packages:
 
 * To connect to Trakt you need to create a new API app: Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript origins and the checkboxes blank.
 
