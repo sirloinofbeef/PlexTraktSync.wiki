@@ -67,4 +67,4 @@ by setting them from `true` to `false` in a text editor:
    quicker. Large sections (such as TV Shows) will still take a significant time.
 
  - The PyTrakt API keys are not stored securely, so if you do not want to have
-   a file containing those on your harddrive, you can not use this project.
+   a file containing those on your hard drive, you can not use this project.
