@@ -1,7 +1,12 @@
-## [[Home]] ##
+This project adds a two-way-sync between trakt.tv and hawke.one. 
+It requires a trakt.tv account, but no Plex premium or Trakt VIP subscriptions.
 
-## Basics ##
-1. [[Home](https://github.com/sirloinofbeef/PlexTraktSync/wiki)]
-1. [[About](https://github.com/sirloinofbeef/PlexTraktSync/wiki/About)]
-1. [[Download](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download)]
-1. [[Installation](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Installation)]
+## Features
+
+ - Media in Plex are added to Trakt collection
+ - Ratings are synced (if ratings differ, Trakt takes precedence)
+ - Watched status are synced (dates are not reported from Trakt to Plex)
+ - Liked lists in Trakt are downloaded and all movies in Plex belonging to that
+   list are added
+ - You can edit the data/config.json file (it's just plain text) to choose what to sync
+ - None of the above requires a Plex Pass or Trakt VIP membership.
