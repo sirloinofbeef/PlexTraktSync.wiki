@@ -1,4 +1,4 @@
-## Hawke.one Plex-Trakt-Sync
+![hawke.one](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/hawke_one_logo.png?raw=true)## Hawke.one Plex-Trakt-Sync
 
 This project adds a two-way-sync between trakt.tv and hawke.one. 
 It requires a trakt.tv account, but no Plex premium or Trakt VIP subscriptions.
