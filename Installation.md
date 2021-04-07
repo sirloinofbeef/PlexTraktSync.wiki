@@ -8,9 +8,11 @@ To setup this project on your own machine, [download the latest version](https:/
 
 ---
 
-**Linux / MacOS** - Use the files in the data folder to complete the following steps:
+**Linux / MacOS**
 
-If you don't have it already, install Python - http://www.python.org
+Use the files in the data folder to complete the following steps:
+
+* If you don't have it already, install Python - http://www.python.org
 
 This should install the required Python packages:
 ```
@@ -26,20 +28,20 @@ pipenv run python main.py
 [pipenv]: https://pipenv.pypa.io/
 
 
-To connect to Trakt you need to create a new API app: Visit
+* To connect to Trakt you need to create a new API app: Visit
 `https://trakt.tv/oauth/applications/new`, give it a meaningful name and enter
 `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript
 origins and the checkboxes blank.
 
-Then, run `python3 main.py`.
+* Then, run `python3 main.py`.
 
-At first run, you will be asked to setup Trakt and Plex access.
+* At first run, you will be asked to setup Trakt and Plex access.
 Follow the instructions, your credentials and API keys will be stored in
 `.env` and `.pytrakt.json` files.
 You can take a look at the progress in the `last_update.log` file which will
 be created. 
 
-An example cronjob line that would run this script every 12 hours:
+* An example cronjob line that would run this script every 12 hours:
 
 ```
 0 */12 * * * cd ~/path/to/this/repo/ && ./data/plex_trakt_sync.sh
