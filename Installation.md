@@ -22,13 +22,13 @@ Use the files in the data folder to complete the following steps:
 
 * At first run, you will be asked to setup Trakt and Plex access. Follow the instructions, your credentials and API keys will be stored in `.env` and `.pytrakt.json` files. You can take a look at the progress in the `last_update.log` file which will be created. 
 
-* An example cronjob line that would run this script every 12 hours:
+* An example cronjob line that would run this script every 12 hours, which can be added to the cronjobs after typing `crontab -e` in the terminal.:
 
 ```
   0 */12 * * * cd ~/path/to/this/repo/ && ./data/plex_trakt_sync.sh
 ```
 
-  This can be added to the cronjobs after typing `crontab -e` in the terminal.
+
 
 ## Sync settings
 
