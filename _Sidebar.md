@@ -1,4 +1,3 @@
-<img src="https://github.com/sirloinofbeef/PlexTraktSync/blob/master/hawke_one_logo.png?raw=true" width="48">
 # [[Home]] #
 # [[Download]] #
 # [[Installation]] #
