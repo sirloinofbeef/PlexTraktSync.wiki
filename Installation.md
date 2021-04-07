@@ -34,8 +34,8 @@ Use the files in the data folder to complete the following steps:
 ## Sync settings
 
 To disable parts of the functionality of this software, look no further than
-`config.json`. Here, in the sync section, you can disable the following things
-by setting them from `true` to `false` in a text editor:
+`config.json`. Here, in the sync section, you can enable / disable the following things
+by setting them to `true` or `false` in a text editor:
 
  - Downloading liked lists from Trakt and adding them to Plex
  - Downloading your watchlist from Trakt and adding it to Plex
