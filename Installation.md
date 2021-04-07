@@ -6,6 +6,7 @@ To setup this project on your own machine, [download the latest version](https:/
 * Run setup.bat and follow the prompts.  
    * Just run it as normal, NOT elevated to Administrator.
 
+---
 
 **Linux / MacOS** - Use the files in the data folder to complete the following steps:
 
