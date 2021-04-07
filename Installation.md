@@ -14,20 +14,10 @@ Use the files in the data folder to complete the following steps:
 
 * If you don't have it already, install Python - http://www.python.org
 
-  This should install the required Python packages:
+* Run this command to install the required Python packages:
 ```
   pip3 install -r requirements.txt
 ```
-
-  Alternatively you can use [pipenv]:
-
-```
-  pip install pipenv
-  pipenv run python main.py
-```
-
-  [pipenv]: https://pipenv.pypa.io/
-
 
 * To connect to Trakt you need to create a new API app: Visit
   `https://trakt.tv/oauth/applications/new`, give it a meaningful name and enter
