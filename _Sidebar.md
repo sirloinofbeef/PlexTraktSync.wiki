@@ -5,5 +5,5 @@
 [[Linux](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Installation)]
 [[MacOS](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Installation)]
 # [[Support]] #
-[[Support]]
+[Discord(https://github.com/sirloinofbeef/PlexTraktSync/wiki/Support)]
 [[FAQ]]
