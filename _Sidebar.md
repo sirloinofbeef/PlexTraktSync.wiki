@@ -1,5 +1,5 @@
 ## Basics ##
-1. [Home(https://github.com/sirloinofbeef/PlexTraktSync/wiki)]
+1. [[Home](https://github.com/sirloinofbeef/PlexTraktSync/wiki)]
 
 [About](https://github.com/sirloinofbeef/PlexTraktSync/wiki/About)
 
