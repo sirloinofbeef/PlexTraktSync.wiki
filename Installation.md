@@ -14,12 +14,12 @@ Use the files in the data folder to complete the following steps:
 
 * If you don't have it already, install Python - http://www.python.org
 
-This should install the required Python packages:
+  This should install the required Python packages:
 ```
-pip3 install -r requirements.txt
+  pip3 install -r requirements.txt
 ```
 
-Alternatively you can use [pipenv]:
+  Alternatively you can use [pipenv]:
 ```
 pip install pipenv
 pipenv run python main.py
