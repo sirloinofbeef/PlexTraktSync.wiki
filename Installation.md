@@ -1,6 +1,6 @@
 To setup this project on your computer, [download the latest version](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and then:
 
-**Windows**
+## Windows
 * If you don't have it already, install Python - http://www.python.org  
    * During install select the **_Add Python X.X to PATH_** option alongside the default values.  
 * Run setup.bat and follow the prompts.  
@@ -8,7 +8,7 @@ To setup this project on your computer, [download the latest version](https://gi
 
 ---
 
-**Linux / MacOS**
+## Linux / MacOS
 
 Use the files in the data folder to complete the following steps:
 
