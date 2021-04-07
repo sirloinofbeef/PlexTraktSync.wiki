@@ -19,7 +19,7 @@ Use the files in the data folder to complete the following steps:
   pip3 install -r requirements.txt
 ```
 
-Alternatively you can use [pipenv]:
+  Alternatively you can use [pipenv]:
 
 ```
   pip install pipenv
