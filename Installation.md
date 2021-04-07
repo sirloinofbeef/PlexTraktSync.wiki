@@ -1,4 +1,4 @@
-To setup this project on your own machine, [download the latest version](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and then:
+To setup this project on your computer, [download the latest version](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and then:
 
 **Windows**
 * If you don't have it already, install Python - http://www.python.org  
