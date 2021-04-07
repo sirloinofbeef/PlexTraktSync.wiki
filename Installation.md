@@ -3,7 +3,9 @@ To setup this project on your computer, [download the latest version](https://gi
 ## Windows
 * If you don't have it already, install Python - http://www.python.org  
    * During install select the **_Add Python X.X to PATH_** option alongside the default values. 
+
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to, eg. `C:\PlexTrakySync`.  
+
 * Run setup.bat and follow the prompts.  
    * Run it as normal, NOT elevated to Administrator.
 
@@ -15,7 +17,9 @@ Use the files in the data folder to complete the following steps:
 
 * If you don't have it already, install Python - http://www.python.org  
 
-* Open a terminal / command prompt and navigate to the 'data' directory of the downloaded script using the command `CD` followed by the path to the data directory.
+*  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.
+
+* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory, eg. `cd ~/PlexTraktSync`.
 
 * Run `pip3 install -r requirements.txt` to install the required Python packages:
 
