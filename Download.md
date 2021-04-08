@@ -1,6 +1,6 @@
 ## Latest version
 [v1.2](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.2).zip) - released 8/04/2021
-* Bypassed Pyperclip on non-Windows OS to avoid unsupported error.
+* Bypassed Pyperclip on non-Windows OS to avoid unsupported error during setup.
 
 ***
 
