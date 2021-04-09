@@ -4,6 +4,13 @@
 
 ***
 
+## Beta versions (may be unstable)
+[vb1.4](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.3.1).zip) - released 9/04/2021
+* Cleaned up the interface for Linux / MacOS users
+* The script is now launched from sync_servers.py, not main.py
+* Added the ability to sequentially sync up to 5 servers
+
+
 ## Archived versions
 [v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
 * Bypassed webbrowesr.open for non Windows OS to allow for headless installs.
