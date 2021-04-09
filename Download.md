@@ -1,4 +1,4 @@
-## Latest version
+## Latest version (stable)
 [v1.3.1](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.3.1).zip) - released 9/04/2021
 * The script now checks for updates on Github when running.
 
