@@ -17,7 +17,7 @@ Use the files in the data folder to complete the following steps:
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.
 
-* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory, eg. `cd ~/PlexTraktSync`.
+* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory, eg. `cd ~/PlexTraktSync/data`.
 
 * Run `pip3 install -r requirements.txt` to install the required Python packages:
 
@@ -32,8 +32,12 @@ Use the files in the data folder to complete the following steps:
 
 ## Adding multiple servers
 The script can sequentially sync with up to 5 servers:
-### Windows 
-dsfds
+### Windows  
+After the initial setup, run setup.bat again and select the `Add a new server configuration` option when prompted.  
+### Linux / MacOS   
+* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory, eg. `cd ~/PlexTraktSync/data`.
+* Run the command `py add_server.py` and follow the prompts.
+
 
 ## Sync settings
 
