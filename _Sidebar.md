@@ -10,4 +10,4 @@
 [Sync settings](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Installation#sync-settings)  
 ### [[Support]] ###
 [Discord](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Support)  
-[[[FAQ]]]
+[[FAQ]]
