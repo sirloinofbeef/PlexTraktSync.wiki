@@ -30,6 +30,9 @@ Use the files in the data folder to complete the following steps:
 * An example cronjob line that would run this script every 12 hours, which can be added to the cronjobs after typing `crontab -e` in the terminal: `0 */12 * * * cd ~/path/to/this/repo/ && ./data/plex_trakt_sync.sh`
 
 
+## Adding multiple servers
+The script can sequentially sync with up to 5 servers:
+
 
 ## Sync settings
 
