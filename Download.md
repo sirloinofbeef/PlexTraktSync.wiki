@@ -30,31 +30,3 @@
 
 [v1.0](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.0).zip) - released 7/04/2021
 * Initial release
-
-***
-
-[beta 2.1](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(b2.1).zip) - released 31/03/2021
-
-***
-
-beta 2.0 - released 30/03/2021
-
-***
-
-beta 1.4 - released 19/03/2021
-
-***
-
-beta 1.3 - released 18/03/2021
-
-***
-
-beta 1.2 - released 17/03/2021
-
-***
-
-beta 1.1 - released 16/03/2021
-
-***
-
-beta 1.0 - released 15/03/2021
