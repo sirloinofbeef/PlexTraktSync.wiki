@@ -10,6 +10,7 @@
 * The script is now launched from sync_servers.py, not main.py
 * Added the ability to sequentially sync up to 5 servers
 
+***
 
 ## Archived versions
 [v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
