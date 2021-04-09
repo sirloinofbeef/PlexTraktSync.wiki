@@ -1,6 +1,7 @@
 ### [[Home]] ###
 ### [[Download]] ###
 [Latest version](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download#latest-version)  
+[Beta versions](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download#beta-versions-may-be-unstable)  
 [Archive](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download#older-versions)  
 ### [[Installation]] ###
 [Windows](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Installation#windows)  
