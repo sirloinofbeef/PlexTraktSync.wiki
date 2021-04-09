@@ -32,7 +32,7 @@ Use the files in the data folder to complete the following steps:
 
 ## Adding multiple servers
 The script can sequentially sync with up to 5 servers:
-# Windows 
+### Windows 
 dsfds
 
 ## Sync settings
