@@ -1,12 +1,16 @@
 ## Latest version
-[v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
-* Bypassed webbrowesr.open for non Windows OS to allow for headless installs.
-* Default setting is now to exclusively sync watched status (this may help speed things up).
-
+[v1.3.1](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.3.1).zip) - released 9/04/2021
+* The script now checks for updates on Github when running.
 
 ***
 
 ## Archived versions
+[v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
+* Bypassed webbrowesr.open for non Windows OS to allow for headless installs.
+* Default setting is now to exclusively sync watched status (this may help speed things up).
+
+***
+
 [v1.2](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.2).zip) - released 8/04/2021
 * Bypassed Pyperclip on non-Windows OS to avoid unsupported error during setup.
 
