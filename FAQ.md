@@ -1,7 +1,7 @@
 
 
 * **How do I update to a new script version?**  
-Download the new version and copy it on top of the existing install, overwriting all files.
+Download the new version and copy it on top of the existing install, overwriting all files.  
 Your settings and cache will be unaffected by the upgrade.
 
 * **Can I sync servers other than Hawke.one / multiple servers?**  
