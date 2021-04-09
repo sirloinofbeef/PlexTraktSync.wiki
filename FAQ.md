@@ -1,5 +1,6 @@
 * **I get an error about not being able to find a shortcut?**  
-This occurs on some Windows systems when the script is run with Administrative privileges. The issue has been patched within v 1.4 and above.
+This occurs on some Windows systems when the script is run with Administrative privileges.  
+The issue has been patched within v 1.4 and above.
 
 * **How do I update to a new script version?**  
 Download the new version and copy it on top of the existing install, overwriting all files.  
