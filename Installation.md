@@ -55,6 +55,7 @@ by setting them to `true` or `false` in a text editor:
  - Downloading your watchlist from Trakt and adding it to Plex _(disabled by default)_
  - Syncing the watched status between Plex and Trakt _(enabled by default)_
  - Syncing the collected status between Plex and Trakt _(disabled by default)_
+ - Display log information in terminal for Movies and / or Shows _(enabled by default)_
 
 ## Notes
 
