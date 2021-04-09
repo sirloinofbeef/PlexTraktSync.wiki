@@ -1,4 +1,4 @@
-### Windows
+## Windows
 * If you don't have it already, install Python - http://www.python.org  
    * During install select the **_Add Python X.X to PATH_** option alongside the default values. 
 
@@ -32,7 +32,8 @@ Use the files in the data folder to complete the following steps:
 
 ## Adding multiple servers
 The script can sequentially sync with up to 5 servers:
-
+# Windows 
+dsfds
 
 ## Sync settings
 
