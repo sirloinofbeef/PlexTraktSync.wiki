@@ -7,7 +7,7 @@
 ## Archived versions
 [v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
 * Bypassed webbrowesr.open for non Windows OS to allow for headless installs.
-* Default setting is now to exclusively sync watched status (this may help speed things up).
+* Default setting is now to exclusively sync watched status (this will speed up the sync).
 
 ***
 
