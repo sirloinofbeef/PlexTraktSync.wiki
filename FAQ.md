@@ -4,7 +4,7 @@
 Download the new version and copy it on top of the existing install, overwriting all files.
 Your settings and cache will be unaffected by the upgrade.
 
-* **Can I sync servers other than Hawke.one?**  
+* **Can I sync servers other than Hawke.one / multiple servers?**  
 This feature will be added in a future release.
 
 * **Do I need to keep the terminal / command prompt open while it's syncing?**  
