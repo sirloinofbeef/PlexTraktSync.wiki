@@ -18,7 +18,8 @@ Use the files in the data folder to complete the following steps:
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.
 
-* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory. _E.g: `cd ~/PlexTraktSync/data`_
+* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory.   
+_E.g: `cd ~/PlexTraktSync/data`_
 
 * Run `pip3 install -r requirements.txt` to install the required Python packages:
 
