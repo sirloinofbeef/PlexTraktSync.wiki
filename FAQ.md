@@ -1,4 +1,6 @@
-**How do I update to a new script version?**  
+
+
+* **How do I update to a new script version?**  
 Download the new version and copy it on top of the existing install, overwriting all files.
 Your settings and cache will be unaffected by the upgrade.
 
