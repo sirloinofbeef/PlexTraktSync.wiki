@@ -51,10 +51,10 @@ To disable parts of the functionality of this software, look no further than
 `config.json`. Here, in the sync section, you can enable / disable the following things
 by setting them to `true` or `false` in a text editor:
 
- - Downloading liked lists from Trakt and adding them to Plex
- - Downloading your watchlist from Trakt and adding it to Plex
- - Syncing the watched status between Plex and Trakt
- - Syncing the collected status between Plex and Trakt
+ - Downloading liked lists from Trakt and adding them to Plex (disabled by default)
+ - Downloading your watchlist from Trakt and adding it to Plex (disabled by default)
+ - Syncing the watched status between Plex and Trakt (enabled by default)
+ - Syncing the collected status between Plex and Trakt (disabled by default)
 
 ## Notes
 
