@@ -3,7 +3,7 @@
    * During install select the **_Add Python X.X to PATH_** option alongside the default values. 
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
-   E.g: `C:\PlexTrakySync`.  
+   _E.g: `C:\PlexTrakySync`_
 
 * Run setup.bat and follow the prompts.  
    * Run it as normal, NOT elevated to Administrator.
