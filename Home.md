@@ -5,7 +5,7 @@ It requires a trakt.tv account, but no Plex premium or Trakt VIP subscriptions.
 
 ## Features
 
- - #Two way Trakt - Plex sync without the need for a Plex Pass or Trakt VIP membership!#
+ - **Two way Trakt - Plex sync without the need for a Plex Pass or Trakt VIP membership!**
  - Media in Plex can be added to Trakt collection _(Option disabled by default)_
  - Ratings can be synced (if ratings differ, Trakt takes precedence) _(Option disabled by default)_
  - Watched status can be synced (dates are not reported from Trakt to Plex) _(Option enabled by default)_
