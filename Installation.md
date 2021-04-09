@@ -21,15 +21,16 @@ Use the files in the data folder to complete the following steps:
 * Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory.   
 _E.g: `cd ~/PlexTraktSync/data`_
 
-* Run `pip3 install -r requirements.txt` to install the required Python packages:
+* Run `pip3 install -r requirements.txt` to install the required Python packages.
 
 * To connect to Trakt you need to create a new API app: Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript origins and the checkboxes blank.
 
-* Run `python3 main.py`.
+* Run `python3 sync_servers.py`.
 
 * At first run, you will be asked to setup Trakt and Plex access. Follow the instructions, your credentials and API keys will be stored in `.env` and `.pytrakt.json` files. You can take a look at the progress in the `last_update.log` file which will be created. 
 
-* An example cronjob line that would run this script every 12 hours, which can be added to the cronjobs after typing `crontab -e` in the terminal: `0 */12 * * * cd ~/path/to/this/repo/ && ./data/plex_trakt_sync.sh`
+* A cronjob line can be used to run this script at set intervals. This is done using the command `crontab -e`, then entering the desired variables.
+_E.g: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh` would run this script every 12 hours._
 
 ---
 
@@ -38,7 +39,8 @@ The script can sequentially sync with up to 5 servers:
 ### Windows  
 After the initial setup, run setup.bat again and select the `Add a new server configuration` option when prompted.  
 ### Linux / MacOS   
-* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory. E.g: `cd ~/PlexTraktSync/data`
+* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory.  
+_E.g: `cd ~/PlexTraktSync/data`_
 * Run the command `py add_server.py` and follow the prompts.
 
 ---
