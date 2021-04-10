@@ -9,7 +9,7 @@
 * Cleaned up the interface for Linux / MacOS users
 * The script is now launched from sync_servers.py, not main.py
 * Added the ability to sequentially sync up to 5 servers
-* Added option to display log in terminal (enabled by default)
+* Added option to display log and progress bar in terminal (enabled by default)
 
 ***
 
