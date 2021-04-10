@@ -27,7 +27,8 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * Run `python3 sync_servers.py` and follow the prompts.
 
-* A cronjob line can be used to run this script at set intervals. This is done using the command `crontab -e`, then entering the desired variables.  
+* A cronjob line can be used to run this script at set intervals.  
+This is done using the command `crontab -e`, then entering the desired variables.  
 _E.g: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh` would run this script every 12 hours._
 
 ---
