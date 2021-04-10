@@ -35,7 +35,7 @@ _E.g: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh` wo
 ---
 
 ## Adding multiple servers
-The script can sequentially sync with up to 5 servers:
+As of v 1.4 the script can sequentially sync with up to 5 servers:
 ### Windows  
 After the initial setup, run setup.bat again and select the `Add a new server configuration` option when prompted.  
 ### Linux / MacOS   
