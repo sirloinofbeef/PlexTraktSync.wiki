@@ -23,7 +23,7 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * Run `pip3 install -r requirements.txt` to install the required Python packages.
 
-* To connect to Trakt you need to create a new API app: Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name _(E.g: `Hawke.one`)_  and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript origins and the checkboxes blank.
+* To connect to Trakt you need to create a new API app: Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name _(e.g: `Hawke.one`)_  and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. You can leave Javascript origins and the checkboxes blank.
 
 * Run `python3 sync_servers.py`.
 
