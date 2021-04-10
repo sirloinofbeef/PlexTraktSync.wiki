@@ -29,7 +29,7 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * At first run, you will be asked to setup Trakt and Plex access. Follow the instructions, your credentials and API keys will be stored in `.env` and `.pytrakt.json` files. You can take a look at the progress in the `last_update.log` file which will be created. 
 
-* A cronjob line can be used to run this script at set intervals. This is done using the command `crontab -e`, then entering the desired variables.
+* A cronjob line can be used to run this script at set intervals. This is done using the command `crontab -e`, then entering the desired variables.  
 _E.g: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh` would run this script every 12 hours._
 
 ---
