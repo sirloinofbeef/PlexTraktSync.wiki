@@ -13,7 +13,7 @@
 
 Use the files in the data folder to complete the following steps:
 
-* If you don't have it already, install Python - http://www.python.org  
+* If you don't have it already, download and install [Python](http://www.python.org).  
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.
 
