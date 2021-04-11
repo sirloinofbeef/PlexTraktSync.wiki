@@ -25,7 +25,7 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * Run `python3 sync_servers.py` and follow the prompts.
 
-* A cronjob line can be used to run Plex - Trakt syncs at regular intervals (optional).  
+* A cronjob line can be used to run syncs at regular intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables.  
 _E.g. to run script every 12 hours: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh`_
 
