@@ -57,7 +57,7 @@ The following options can be toggled by changing them to `true` or `false` using
 
 ## Notes
 
- - The first execution of the script will take a long time (up to 12 hours). 
+ - The first execution of the script will take a long time (up to 12 hours).  
    After that movies, shows and Trakt lists are cached, so it should run quicker.  
    Large sections (such as TV Shows) will still take a significant time.
 
