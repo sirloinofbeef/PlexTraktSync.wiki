@@ -1,5 +1,5 @@
 ## Windows
-* If you don't have it already [download Python](http://www.python.org), <ins>being sure select the **_Add Python X.X to PATH_** option</ins> alongside the default values during install. 
+* If you don't have it already [download Python](http://www.python.org), <ins>being sure select the _`Add Python X.X to PATH`_ option</ins> alongside the default values during install. 
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
    _E.g: `C:\PlexTrakySync`_
