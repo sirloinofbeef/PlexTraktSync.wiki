@@ -35,7 +35,7 @@ _E.g. to run script every 12 hours: `0 */12 * * * cd ~/path/to/PlexTraktSync/ &&
 ## Adding multiple servers
 As of v 1.4 the script can sequentially sync with up to 5 servers:
 ### Windows  
-After the initial setup, run setup.bat again and select the `Add a new server configuration` option when prompted.  
+After the initial setup, run setup.bat again and select the `Configure the script to work with multiple servers` option when prompted.  
 ### Linux / MacOS   
 * Open a terminal / command prompt and navigate to the `data` directory of the downloaded script using the command `CD` followed by the path to the data directory.  
 _E.g: `cd ~/PlexTraktSync/data`_
