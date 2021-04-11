@@ -6,7 +6,6 @@
    _E.g: `C:\PlexTrakySync`_
 
 * Run setup.bat and follow the prompts.  
-   * Run it as normal, NOT elevated to Administrator.
 
 ---
 
