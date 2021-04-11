@@ -46,9 +46,8 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 ## Sync settings
 
-To disable parts of the functionality of this software, look no further than
-`config.json`. Here, in the sync section, you can enable / disable the following things
-by setting them to `true` or `false` in a text editor:
+Script options can be disabled/enabled by editing `config.json` in the `data` directory.  
+The following options can be toggled by changing them to `true` or `false` using a text editor:
 
  - Downloading liked lists from Trakt and adding them to Plex _(disabled by default)_
  - Downloading your watchlist from Trakt and adding it to Plex _(disabled by default)_
