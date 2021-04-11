@@ -1,3 +1,6 @@
+If updating from a previous version simply download the new version and copy it on top of the existing install overwriting all files.
+Your settings and cache will be unaffected by the upgrade.
+
 ## Latest version (stable)
 [v1.3.1](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.3.1).zip) - released 9/04/2021
 * The script now checks for updates on Github when running
