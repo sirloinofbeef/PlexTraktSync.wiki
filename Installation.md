@@ -27,8 +27,8 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables.  
-_E.g. `crontab -e 0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh`  
-For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/examples.html)_
+_E.g. `crontab -e 0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh`_  
+For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/examples.html)
 
 ---
 
