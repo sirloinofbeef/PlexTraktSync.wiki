@@ -35,7 +35,7 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 ## Adding multiple servers
 As of v 1.4 the script can sequentially sync with up to 5 servers:
 ### Windows  
-After the initial setup, run setup.bat again and select the `Configure the script to work with multiple servers` option when prompted.  
+After the initial setup, run `setup.bat` again and select `Configure the script to work with multiple servers` when prompted.  
 ### Linux / MacOS   
 * Open a terminal / command prompt and navigate to the `data` directory of the downloaded script.  
   This is done using the command `CD` followed by the path to the data directory.  
