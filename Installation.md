@@ -5,7 +5,7 @@
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
    _E.g: `C:\PlexTrakySync`_
 
-* Run setup.bat and follow the prompts.  
+* Run `setup.bat` and follow the prompts.  
 
 ---
 
