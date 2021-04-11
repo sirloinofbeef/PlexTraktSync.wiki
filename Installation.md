@@ -23,12 +23,9 @@ _E.g: `cd ~/PlexTraktSync/data`_
 
 * Run `pip3 install -r requirements.txt` to install the required Python packages.
 
-* To connect to Trakt you need to create a new API app:  
-  Visit [https://trakt.tv/oauth/applications/new](https://trakt.tv/oauth/applications/new), give it a meaningful name _(e.g: `Hawke.one`)_  and enter `urn:ietf:wg:oauth:2.0:oob`as the redirect url. JavaScript origins and the checkboxes can be left blank.
-
 * Run `python3 sync_servers.py` and follow the prompts.
 
-* A cronjob line can be used to run this script at set intervals.  
+* A cronjob line can be used to run this script at set intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables.  
 _E.g. to run script every 12 hours: `0 */12 * * * cd ~/path/to/PlexTraktSync/ && ./data/plex_trakt_sync.sh`_
 
