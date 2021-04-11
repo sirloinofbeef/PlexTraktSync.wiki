@@ -1,5 +1,5 @@
 ## Windows
-* If you don't have it already [download Python](http://www.python.org).  
+* If you don't have it already download [Python](http://www.python.org).  
   **Be sure to select the `Add Python X.X to PATH` option alongside the default values during install.** 
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
