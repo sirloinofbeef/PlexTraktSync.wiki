@@ -53,13 +53,13 @@ The following options can be toggled by changing them to `true` or `false` using
  - Downloading your watchlist from Trakt and adding it to Plex _(disabled by default)_
  - Syncing the watched status between Plex and Trakt _(enabled by default)_
  - Syncing the collected status between Plex and Trakt _(disabled by default)_
- - Display log information in terminal for Movies and / or Shows _(enabled by default)_
+ - Display progress information in terminal for Movies and / or Shows _(enabled by default)_
 
 ## Notes
 
  - The first execution of the script will take a long time (up to 12 hours). 
-   After that, movie details and Trakt lists are cached, so it should run 
-   quicker. Large sections (such as TV Shows) will still take a significant time.
+   After that movies, shows and Trakt lists are cached, so it should run quicker.  
+   Large sections (such as TV Shows) will still take a significant time.
 
  - The PyTrakt API keys are not stored securely, so if you do not want to have
    a file containing those on your hard drive, you can not use this project.
