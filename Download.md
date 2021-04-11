@@ -2,8 +2,9 @@ If updating from a previous version simply download the new version and copy it 
 Your settings and cache will be unaffected by the upgrade.
 
 ## Latest version (stable)
-[v1.3.1](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master%20(1.3.1).zip) - released 9/04/2021
-* The script now checks for updates on Github when running
+[v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
+* Bypassed webbrowesr.open for non Windows OS to allow for headless installs
+* Default setting is now to exclusively sync watched status (this will speed up the sync)
 
 ***
 
@@ -17,6 +18,11 @@ Your settings and cache will be unaffected by the upgrade.
 ***
 
 ## Archived versions
+v1.3.1 - released 9/04/2021
+* The script now checks for updates on Github when running
+
+***
+
 [v1.3](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync-master%20(1.3).zip) - released 9/04/2021
 * Bypassed webbrowesr.open for non Windows OS to allow for headless installs
 * Default setting is now to exclusively sync watched status (this will speed up the sync)
