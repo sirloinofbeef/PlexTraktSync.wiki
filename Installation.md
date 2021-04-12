@@ -47,7 +47,7 @@ After the initial setup, run `setup.bat` again and select `Configure the script 
 * Open a terminal / command prompt and navigate to the `data` directory of the downloaded script.  
   This is done using the command `CD` followed by the path to the data directory.  
 _E.g: `cd ~/PlexTraktSync/data`_
-* Run the command `py add_server.py` and follow the prompts.
+* Run the command `python3 add_server.py` and follow the prompts.
 
 ---
 
