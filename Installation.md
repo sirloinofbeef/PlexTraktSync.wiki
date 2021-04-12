@@ -33,7 +33,7 @@ Open a terminal / command prompt and follow these steps:
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables.  
-_E.g. `crontab -e 0 */12 * * * cd ~/scripts/PlexTraktSync/.venv/bin/data/plex_trakt_sync.sh`_  
+`crontab -e 0 */12 * * * cd ~/scripts/PlexTraktSync/.venv/bin/data/plex_trakt_sync.sh` (this would run the script every 12 hours)  
 For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/examples.html)
 
 ---
