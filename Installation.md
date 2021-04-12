@@ -32,7 +32,7 @@ Open a terminal / command prompt and follow these steps:
   `~/scripts/PlexTraktSync/.venv/bin/python3 main.py`  
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
-This is done using the command `crontab -e`, then entering the desired variables.  
+This is done using the command `crontab -e`, then entering the desired variables:  
 `crontab -e 0 */12 * * * cd ~/scripts/PlexTraktSync/.venv/bin/data/plex_trakt_sync.sh` (for run every 12 hours)  
 For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/examples.html)
 
