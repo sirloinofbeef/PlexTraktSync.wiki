@@ -47,7 +47,7 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
  
 Open a terminal / command prompt and follow these steps:
 
-* Navigate to the script's `data` folder using the command `cd` followed by the path to the script:
+* Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
   E.g. `cd scripts/plex/PlexTraktSync/data`
 
 * Install the script dependencies:  
