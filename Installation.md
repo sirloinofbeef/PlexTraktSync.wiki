@@ -9,7 +9,37 @@
 
 ---
 
-## Linux / MacOS
+## Linux
+
+Open a terminal / command prompt and follow these steps:
+
+* If you don't have it already, download and install [Python](http://www.python.org):  
+  `sudo apt-get update`  
+  `sudo apt-get install python3`  
+
+*  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to:  
+  `mkdir -p ~/scripts/`  
+  `cd ~/scripts/`  
+  `git clone https://github.com/sirloinofbeef/PlexTraktSync.git`  
+
+* Create a virtual environment to isolate the script from your OS:  
+  `python3 -m venv ~/scripts/PlexTraktSync/.venv`  
+
+* Install the script dependancies:  
+  `~/scripts/PlexTraktSync/.venv/bin/pip3 install -r requirements.txt`  
+
+* Run the script to start the setup and sync process:  
+  `~/scripts/PlexTraktSync/.venv/bin/python3 main.py`  
+
+* A cronjob line can be used to run syncs at regular intervals (optional).  
+This is done using the command `crontab -e`, then entering the desired variables:  
+`0 */12 * * * cd ~/scripts/PlexTraktSync/ && ~/scripts/PlexTraktSync/.venv/bin/python3 ~/scripts/PlexTraktSync/main.py`  
+This example would run the script every 12 hours.  
+For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/examples.html)
+
+---
+
+## MacOS
 
 Open a terminal / command prompt and follow these steps:
 
