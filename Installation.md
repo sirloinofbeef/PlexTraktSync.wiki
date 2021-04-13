@@ -51,7 +51,7 @@ Open a terminal and follow these steps:
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
 
 * Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
-  E.g. `cd scripts/plex/PlexTraktSync/data`
+  E.g. `cd path/to/your/script/PlexTraktSync/data`
 
 * Install the script dependencies:  
   `pip3 install -r requirements.txt`  
