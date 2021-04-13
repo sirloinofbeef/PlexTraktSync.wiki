@@ -41,19 +41,22 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 
 ## MacOS
 
+Open a terminal and follow these steps:
+
 * If you don't have it already, download and install [Python](https://www.python.org/downloads/mac-osx/).   
+  This can be done manually using the URL above, or via Homebrew:
+  `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"  
+  `brew install python`
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
- 
-* Open a terminal and follow these steps:
 
-  * Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
+* Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
   E.g. `cd scripts/plex/PlexTraktSync/data`
 
-  * Install the script dependencies:  
+* Install the script dependencies:  
   `pip3 install -r requirements.txt`  
 
-  * Run the script to start the setup and sync process:  
+* Run the script to start the setup and sync process:  
   `python3 main.py`  
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
