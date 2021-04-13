@@ -11,7 +11,7 @@
 
 ## Linux
 
-Open a terminal / command prompt and follow these steps:
+Open a terminal and follow these steps:
 
 * If you don't have it already, download and install [Python](http://www.python.org):  
   `sudo apt-get update`  
@@ -45,7 +45,7 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 
 *  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
  
-* Open a terminal / command prompt and follow these steps:
+* Open a terminal and follow these steps:
 
   * Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
   E.g. `cd scripts/plex/PlexTraktSync/data`
