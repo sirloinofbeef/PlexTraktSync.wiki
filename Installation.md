@@ -44,7 +44,7 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 Open a terminal and follow these steps:
 
 * If you don't have it already, download and install [Python](https://www.python.org/downloads/mac-osx/).   
-  This can be done manually using the URL above, or via Homebrew:
+  This can be done manually using the URL above, or via Homebrew:  
   `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`  
   `brew install python`
 
