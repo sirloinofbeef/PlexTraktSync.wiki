@@ -13,7 +13,7 @@ Your settings and cache will be unaffected by the upgrade.
 * Cleaned up the interface for Linux / MacOS users
 * The script is now launched from sync_servers.py, not main.py
 * Added the ability to sequentially sync up to 5 servers
-* Added optional ability to display log and progress bar in terminal (enabled by default)
+* Added optional ability to display progress bars and information in terminal (enabled by default)
 * The script now checks for updates on Github when running
 
 ***
