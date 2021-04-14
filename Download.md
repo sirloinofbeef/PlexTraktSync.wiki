@@ -9,12 +9,12 @@ Your settings and cache will be unaffected by the upgrade.
 ***
 
 ## Beta versions (may be unstable)
-[vb1.4.3](https://github.com/sirloinofbeef/PlexTraktSync/raw/master/releases/PlexTraktSync-master(b1.4.3).zip) - released 10/04/2021
+[vb1.4.4](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync%20(b1.4.4).zip) - released 10/04/2021
 * Cleaned up the interface for Linux / MacOS users
-* The script is now launched from sync_servers.py, not main.py
-* Added the ability to sequentially sync up to 5 servers
 * Added optional ability to display progress bars and information in terminal (enabled by default)
 * The script now checks for updates on Github when running
+* ~~Added the ability to sequentially sync up to 5 servers~~ (Removed for a later update)
+* ~~The script is now launched from sync_servers.py, not main.py~~ (main.py remains the launcher)
 
 ***
 
