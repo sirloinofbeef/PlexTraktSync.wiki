@@ -9,7 +9,7 @@ Your settings and cache will be unaffected by the upgrade.
 ***
 
 ## Beta versions (may be unstable)
-[vb1.4.4](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync%20(b1.4.4).zip) - released 14/04/2021
+[vb1.4.5](https://github.com/sirloinofbeef/PlexTraktSync/blob/master/releases/PlexTraktSync%20(b1.4.5).zip) - released 14/04/2021
 * Cleaned up the interface for Linux / MacOS users
 * Added optional ability to display progress bars and information in terminal (enabled by default)
 * The script now checks for updates on Github when running
