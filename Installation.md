@@ -68,8 +68,7 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 ---
 
 ## Syncing with multiple servers
-Whilst the script is configured primarily for use with Hawke.one, multiple instances can be run consecutively to sync to multiple Plex servers.  
-NOTE: Do not run more than one instance simultaneously as this will violate Trakt's polling restrictions and your account may be restricted.
+Whilst the script is configured primarily for use with Hawke.one, multiple instances can be run consecutively to sync to multiple Plex servers. NOTE: Do not run more than one instance simultaneously as this will violate Trakt's polling restrictions and your account may be restricted.
 
 ---
 
