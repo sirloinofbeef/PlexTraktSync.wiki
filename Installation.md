@@ -67,15 +67,9 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 
 ---
 
-## Adding multiple servers
-As of v 1.4 the script can sequentially sync with up to 5 servers:
-### Windows  
-After the initial setup, run `setup.bat` again and select `Configure the script to work with multiple servers` when prompted.  
-### Linux / MacOS   
-* Open a terminal / command prompt and navigate to the `data` directory of the downloaded script.  
-  This is done using the command `CD` followed by the path to the data directory.  
-_E.g: `cd ~/PlexTraktSync/data`_
-* Run the command `python3 add_server.py` and follow the prompts.
+## Syncing with multiple servers
+Whilst the script is configured primarily for use with Hawke.one, multiple instances can be run consecutively to sync to multiple Plex servers.  
+NOTE: Do not run more than one instance simultaneously as this will violate Trakt's polling restrictions and your account may be restricted.
 
 ---
 
