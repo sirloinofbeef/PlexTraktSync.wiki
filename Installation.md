@@ -41,23 +41,27 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 
 ## MacOS
 
-Open a terminal and follow these steps:
+* [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download) and extract it from the zip file. 
+   * Take note of the folder in which you've unpacked the zip. In this example, the folder is in `~/Downloads`. 
+   * Make sure the name of the folder is PlexTraktSync.
 
-* If you don't have it already, download and install [Python](https://www.python.org/downloads/mac-osx/).   
-  This can be done manually using the URL above, or via Homebrew:  
-  `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`  
-  `brew install python`
+* Open Terminal and check if you have Python installed:
+  `python3 --version`
+   * If do not have Python, [download](https://www.python.org/downloads/mac-osx/) and install it manually, or use Homebrew:
+     `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+     `brew install python`
 
-*  [Download the latest version of the script](https://github.com/sirloinofbeef/PlexTraktSync/wiki/Download), and store it somewhere you have access to.  
+* Open Terminal and navigate to the data folder using the command `CD` followed by the path to the script:
+  `cd ~/Downloads/PlexTraktSync/data`
 
-* Navigate to the script's `data` folder using the command `cd` followed by the path to the script:  
-  E.g. `cd path/to/your/script/PlexTraktSync/data`
+* Create a virtual environment to isolate the script from your OS:
+  `python3 -m venv ~/Downloads/PlexTraktSync/.venv`
 
-* Install the script dependencies:  
-  `pip3 install -r requirements.txt`  
+* Install the script dependancies:
+  `~/Downloads/PlexTraktSync/.venv/bin/pip3 install -r requirements.txt`
 
-* Run the script to start the setup and sync process:  
-  `python3 main.py`  
+* Run the script to start the setup and sync process:
+  `~/Downloads/PlexTraktSync/.venv/bin/python3 main.py`
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables:  
