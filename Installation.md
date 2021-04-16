@@ -7,7 +7,7 @@
 
 * Run `setup.bat` and follow the prompts.  
 
----
+--- 
 
 ## Linux
 
@@ -47,8 +47,8 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
 
 * Open Terminal and check if you have Python installed:
   `python3 --version`
-   * If do not have Python, [download](https://www.python.org/downloads/mac-osx/) and install it manually, or use Homebrew:
-     `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+   * If do not have Python, [download](https://www.python.org/downloads/mac-osx/) and install it manually, or use Homebrew:  
+     `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`  
      `brew install python`
 
 * Open Terminal and navigate to the data folder using the command `CD` followed by the path to the script:
