@@ -45,22 +45,22 @@ For help configuring your own crontab, try [Crontab Guru](https://crontab.guru/e
    * Take note of the folder in which you've unpacked the zip. In this example, the folder is in `~/Downloads`. 
    * Make sure the name of the folder is PlexTraktSync.
 
-* Open Terminal and check if you have Python installed:
+* Open Terminal and check if you have Python installed:  
   `python3 --version`
    * If do not have Python, [download](https://www.python.org/downloads/mac-osx/) and install it manually, or use Homebrew:  
      `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`  
      `brew install python`
 
-* Open Terminal and navigate to the data folder using the command `CD` followed by the path to the script:
+* Open Terminal and navigate to the data folder using the command `CD` followed by the path to the script:  
   `cd ~/Downloads/PlexTraktSync/data`
 
-* Create a virtual environment to isolate the script from your OS:
+* Create a virtual environment to isolate the script from your OS:  
   `python3 -m venv ~/Downloads/PlexTraktSync/.venv`
 
-* Install the script dependancies:
+* Install the script dependancies:  
   `~/Downloads/PlexTraktSync/.venv/bin/pip3 install -r requirements.txt`
 
-* Run the script to start the setup and sync process:
+* Run the script to start the setup and sync process:  
   `~/Downloads/PlexTraktSync/.venv/bin/python3 main.py`
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
