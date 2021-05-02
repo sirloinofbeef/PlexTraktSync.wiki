@@ -7,6 +7,9 @@
 
 * Run `setup.bat` and follow the prompts.  
 
+* If you have 2 Factor Authentication enabled on Plex, you can append the code to your password.  
+   _E.g: `PASSWORDcode`_
+
 --- 
 
 ## Linux
@@ -25,11 +28,14 @@ Open a terminal and follow these steps:
 * Create a virtual environment to isolate the script from your OS:  
   `python3 -m venv ~/scripts/PlexTraktSync/.venv`  
 
-* Install the script dependancies:  
+* Install the script dependencies:  
   `~/scripts/PlexTraktSync/.venv/bin/pip3 install -r requirements.txt`  
 
 * Run the script to start the setup and sync process:  
   `~/scripts/PlexTraktSync/.venv/bin/python3 main.py`  
+
+* If you have 2 Factor Authentication enabled on Plex, you can append the code to your password.  
+   _E.g: `PASSWORDcode`_
 
 * A cronjob line can be used to run syncs at regular intervals (optional).  
 This is done using the command `crontab -e`, then entering the desired variables:  
